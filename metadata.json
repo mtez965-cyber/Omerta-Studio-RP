@@ -1,0 +1,6 @@
+{
+  "name": "OMERTA STUDIO RP — Présentation PFE",
+  "description": "Présentation vidéo interactive du projet de fin d'études OMERTA STUDIO RP (serveur GTA V Roleplay FiveM) destinée à Madame Soumaya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
